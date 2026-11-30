@@ -6,13 +6,13 @@ I build practical automation tools and backend solutions that reduce repetitive 
 
 ## Core Services
 
-- **Python Automation:** Workflow automation, web scraping, API integrations, and custom scripts.
+- **Python Automation:** Workflow automation, web scraping, browser automation, API integrations, and custom scripts.
 - **Backend Development:** REST API development, database integration, and backend services.
 - **Linux & Infrastructure:** Linux server administration, troubleshooting, and system maintenance.
 - **DevOps & Deployment:** Docker-based deployments, automation, and infrastructure operations.
 - **Network Automation:** Network diagnostics, configuration automation, and VPN-related solutions.
 
-## Selected Projects
+## Selected Case Studies
 
 ### E-commerce Product Price Automation
 
@@ -22,12 +22,30 @@ The system automated supplier price retrieval, configurable pricing updates, and
 
 **Technologies:** Python, Selenium, WooCommerce REST API
 
-[View Case Study](case-studies/ecommerce-price-automation.md)
+[Read the case study](case-studies/ecommerce-price-automation.md)
+
+### Automated Railway Ticket Booking System
+
+Designed and developed a commercial railway ticket booking automation system. It continuously monitored ticket availability, evaluated user-defined travel and pricing preferences, and initiated reservations when matching tickets became available.
+
+According to project records, the system processed more than 100 successful reservations.
+
+**Technologies:** Python, Tkinter, Selenium, HTTP Requests, Linux
+
+[Read the case study](case-studies/automated-railway-ticket-booking.md)
+
+### Flight Ticketing & Real-Time Price Monitoring Automation
+
+Built two independent automation solutions for travel businesses: a Telegram bot that generated personalized flight-ticket PDFs from an existing template, and a flight-price monitoring bot that used browser automation to detect price changes and notify users.
+
+**Technologies:** Python, Telegram Bot API, Playwright, Selenium, PDF Generation
+
+[Read the case study](case-studies/flight-automation-system.md)
 
 ## Technical Skills
 
 - **Languages:** Python
-- **Automation:** Selenium, API Integration, Web Scraping
+- **Automation:** Selenium, Playwright, API Integration, Web Scraping
 - **Backend:** REST APIs, MongoDB, Redis
 - **Infrastructure:** Linux, Networking, VPN Technologies
 - **DevOps:** Docker, Deployment Automation
