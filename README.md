@@ -1,4 +1,4 @@
-# Arta Alipour | Python & Infrastructure Engineer
+# Arta Alipour | Python Automation & Infrastructure Engineer
 
 Python developer and infrastructure engineer with 5+ years of hands-on experience in IT operations, automation, Linux systems, and backend development.
 
